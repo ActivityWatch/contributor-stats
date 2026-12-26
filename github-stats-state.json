@@ -2,11 +2,11 @@
   "repos": {
     "ActivityWatch/activitywatch": {
       "last_synced": {
-        "comments": "2026-12-26T05:34:50.691524",
-        "issues": "2026-12-26T05:34:50.094979",
-        "pr_comments": "2026-12-26T05:34:53.118472",
-        "prs": "2026-12-26T05:34:51.588369",
-        "prs_merged": "2026-12-26T05:34:52.648070"
+        "comments": "2026-12-26T14:08:29.387956",
+        "issues": "2026-12-26T14:08:28.736753",
+        "pr_comments": "2026-12-26T14:08:35.789850",
+        "prs": "2026-12-26T14:08:30.152049",
+        "prs_merged": "2026-12-26T14:08:35.199171"
       },
       "users": {
         "0xAshish": {
@@ -2349,14 +2349,15 @@
             "2026-12-19",
             "2026-12-20",
             "2026-12-22",
-            "2026-12-23"
+            "2026-12-23",
+            "2026-12-26"
           ],
-          "comment_words": 84086,
-          "comments": 1771,
-          "issues": 320,
+          "comment_words": 84088,
+          "comments": 1772,
+          "issues": 321,
           "pr_comments": 147,
-          "prs": 132,
-          "prs_merged": 116
+          "prs": 133,
+          "prs_merged": 117
         },
         "FakeTuxedo": {
           "active_days": [
@@ -2902,14 +2903,15 @@
         },
         "JayPokale": {
           "active_days": [
-            "2026-12-06"
+            "2026-12-06",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "JaydonZhao": {
           "active_days": [
@@ -4878,25 +4880,26 @@
             "2026-12-25",
             "2026-12-26"
           ],
-          "comment_words": 159524,
-          "comments": 878,
-          "issues": 167,
-          "pr_comments": 408,
-          "prs": 137,
-          "prs_merged": 102
+          "comment_words": 164049,
+          "comments": 886,
+          "issues": 170,
+          "pr_comments": 419,
+          "prs": 138,
+          "prs_merged": 113
         },
         "TimeToLearnAlice": {
           "active_days": [
             "2026-12-23",
             "2026-12-24",
-            "2026-12-25"
+            "2026-12-25",
+            "2026-12-26"
           ],
-          "comment_words": 632,
-          "comments": 3,
+          "comment_words": 849,
+          "comments": 7,
           "issues": 5,
           "pr_comments": 6,
           "prs": 5,
-          "prs_merged": 1
+          "prs_merged": 4
         },
         "TimoRenk-nebumind": {
           "active_days": [
@@ -10349,14 +10352,15 @@
             "2026-10-01",
             "2026-10-10",
             "2026-10-13",
-            "2026-12-22"
+            "2026-12-22",
+            "2026-12-26"
           ],
           "comment_words": 1560,
           "comments": 12,
           "issues": 3,
           "pr_comments": 0,
           "prs": 3,
-          "prs_merged": 2
+          "prs_merged": 3
         },
         "kw-pr": {
           "active_days": [
@@ -10720,14 +10724,15 @@
         },
         "m3tinbekar": {
           "active_days": [
-            "2026-12-18"
+            "2026-12-18",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "macbrayne": {
           "active_days": [
@@ -15275,11 +15280,11 @@
     },
     "ActivityWatch/activitywatch-old": {
       "last_synced": {
-        "comments": "2026-12-26T05:34:54.229908",
-        "issues": "2026-12-26T05:34:53.658911",
-        "pr_comments": "2026-12-26T05:34:55.546545",
-        "prs": "2026-12-26T05:34:54.639525",
-        "prs_merged": "2026-12-26T05:34:55.107752"
+        "comments": "2026-12-26T14:08:36.886356",
+        "issues": "2026-12-26T14:08:36.433930",
+        "pr_comments": "2026-12-26T14:08:38.117415",
+        "prs": "2026-12-26T14:08:37.291135",
+        "prs_merged": "2026-12-26T14:08:37.728305"
       },
       "users": {
         "ErikBjare": {
@@ -15337,11 +15342,11 @@
     },
     "ActivityWatch/activitywatch.github.io": {
       "last_synced": {
-        "comments": "2026-12-26T05:34:56.697053",
-        "issues": "2026-12-26T05:34:56.147138",
-        "pr_comments": "2026-12-26T05:34:58.742977",
-        "prs": "2026-12-26T05:34:57.483516",
-        "prs_merged": "2026-12-26T05:34:58.231086"
+        "comments": "2026-12-26T14:08:39.277677",
+        "issues": "2026-12-26T14:08:38.790027",
+        "pr_comments": "2026-12-26T14:08:41.873998",
+        "prs": "2026-12-26T14:08:40.012547",
+        "prs_merged": "2026-12-26T14:08:41.397762"
       },
       "users": {
         "0xbrayo": {
@@ -15490,14 +15495,15 @@
             "2026-12-17",
             "2026-12-18",
             "2026-12-23",
-            "2026-12-24"
+            "2026-12-24",
+            "2026-12-26"
           ],
           "comment_words": 13928,
           "comments": 93,
           "issues": 58,
           "pr_comments": 56,
           "prs": 55,
-          "prs_merged": 45
+          "prs_merged": 48
         },
         "TimeToLearnAlice": {
           "active_days": [
@@ -15674,11 +15680,11 @@
     },
     "ActivityWatch/aw-android": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:00.242597",
-        "issues": "2026-12-26T05:34:59.652666",
-        "pr_comments": "2026-12-26T05:35:03.880272",
-        "prs": "2026-12-26T05:35:01.291672",
-        "prs_merged": "2026-12-26T05:35:03.253588"
+        "comments": "2026-12-26T14:08:43.238285",
+        "issues": "2026-12-26T14:08:42.717330",
+        "pr_comments": "2026-12-26T14:08:51.098223",
+        "prs": "2026-12-26T14:08:43.948058",
+        "prs_merged": "2026-12-26T14:08:50.418252"
       },
       "users": {
         "0xbrayo": {
@@ -15751,14 +15757,15 @@
             "2026-11-09",
             "2026-11-23",
             "2026-12-03",
-            "2026-12-07"
+            "2026-12-07",
+            "2026-12-26"
           ],
           "comment_words": 2023,
           "comments": 170,
           "issues": 68,
           "pr_comments": 49,
           "prs": 58,
-          "prs_merged": 27
+          "prs_merged": 47
         },
         "2br-2b": {
           "active_days": [
@@ -16536,23 +16543,23 @@
             "2026-12-25",
             "2026-12-26"
           ],
-          "comment_words": 245596,
-          "comments": 1334,
+          "comment_words": 252404,
+          "comments": 1345,
           "issues": 231,
-          "pr_comments": 814,
+          "pr_comments": 825,
           "prs": 186,
-          "prs_merged": 152
+          "prs_merged": 156
         },
         "TimeToLearnAlice": {
           "active_days": [
             "2026-12-26"
           ],
-          "comment_words": 0,
-          "comments": 0,
+          "comment_words": 150,
+          "comments": 2,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "Tisckkytt": {
           "active_days": [
@@ -16820,6 +16827,17 @@
           "comment_words": 67,
           "comments": 2,
           "issues": 0,
+          "pr_comments": 0,
+          "prs": 0,
+          "prs_merged": 0
+        },
+        "dontforget777": {
+          "active_days": [
+            "2026-12-26"
+          ],
+          "comment_words": 122,
+          "comments": 1,
+          "issues": 1,
           "pr_comments": 0,
           "prs": 0,
           "prs_merged": 0
@@ -17484,14 +17502,15 @@
         },
         "strazto": {
           "active_days": [
-            "2026-12-08"
+            "2026-12-08",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "suraj-ingle": {
           "active_days": [
@@ -17659,11 +17678,11 @@
     },
     "ActivityWatch/aw-client": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:05.310828",
-        "issues": "2026-12-26T05:35:04.685514",
-        "pr_comments": "2026-12-26T05:35:08.330732",
-        "prs": "2026-12-26T05:35:06.400254",
-        "prs_merged": "2026-12-26T05:35:07.682300"
+        "comments": "2026-12-26T14:08:52.483788",
+        "issues": "2026-12-26T14:08:51.947322",
+        "pr_comments": "2026-12-26T14:08:56.451783",
+        "prs": "2026-12-26T14:08:53.362635",
+        "prs_merged": "2026-12-26T14:08:55.884128"
       },
       "users": {
         "0xbrayo": {
@@ -17985,12 +18004,23 @@
             "2026-12-25",
             "2026-12-26"
           ],
-          "comment_words": 50791,
-          "comments": 346,
+          "comment_words": 50953,
+          "comments": 347,
           "issues": 66,
           "pr_comments": 185,
           "prs": 52,
-          "prs_merged": 36
+          "prs_merged": 41
+        },
+        "TimeToLearnAlice": {
+          "active_days": [
+            "2026-12-26"
+          ],
+          "comment_words": 133,
+          "comments": 3,
+          "issues": 0,
+          "pr_comments": 0,
+          "prs": 0,
+          "prs_merged": 0
         },
         "VictorWinberg": {
           "active_days": [
@@ -18058,14 +18088,15 @@
         },
         "andreivince": {
           "active_days": [
-            "2026-10-25"
+            "2026-10-25",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "benjaminvdb": {
           "active_days": [
@@ -18084,25 +18115,27 @@
             "2026-05-17",
             "2026-05-18",
             "2026-05-26",
-            "2026-05-27"
+            "2026-05-27",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 3,
           "pr_comments": 0,
           "prs": 3,
-          "prs_merged": 2
+          "prs_merged": 3
         },
         "hooger": {
           "active_days": [
-            "2022-08-26"
+            "2022-08-26",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "huantianad": {
           "active_days": [
@@ -18373,11 +18406,11 @@
     },
     "ActivityWatch/aw-client-js": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:09.479979",
-        "issues": "2026-12-26T05:35:08.967440",
-        "pr_comments": "2026-12-26T05:35:11.347589",
-        "prs": "2026-12-26T05:35:10.151371",
-        "prs_merged": "2026-12-26T05:35:10.824081"
+        "comments": "2026-12-26T14:08:57.653534",
+        "issues": "2026-12-26T14:08:57.150189",
+        "pr_comments": "2026-12-26T14:09:00.357789",
+        "prs": "2026-12-26T14:08:58.524353",
+        "prs_merged": "2026-12-26T14:08:59.873963"
       },
       "users": {
         "0xbrayo": {
@@ -18607,21 +18640,21 @@
     },
     "ActivityWatch/aw-client-rust": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:12.414431",
-        "issues": "2026-12-26T05:35:11.953309",
-        "pr_comments": "2026-12-26T05:35:13.831777",
-        "prs": "2026-12-26T05:35:12.836240",
-        "prs_merged": "2026-12-26T05:35:13.289667"
+        "comments": "2026-12-26T14:09:01.468774",
+        "issues": "2026-12-26T14:09:00.981884",
+        "pr_comments": "2026-12-26T14:09:02.901594",
+        "prs": "2026-12-26T14:09:02.085057",
+        "prs_merged": "2026-12-26T14:09:02.510568"
       },
       "users": {}
     },
     "ActivityWatch/aw-core": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:15.100730",
-        "issues": "2026-12-26T05:35:14.546671",
-        "pr_comments": "2026-12-26T05:35:17.109797",
-        "prs": "2026-12-26T05:35:15.846387",
-        "prs_merged": "2026-12-26T05:35:16.594969"
+        "comments": "2026-12-26T14:09:04.288916",
+        "issues": "2026-12-26T14:09:03.658021",
+        "pr_comments": "2026-12-26T14:09:08.031564",
+        "prs": "2026-12-26T14:09:05.102773",
+        "prs_merged": "2026-12-26T14:09:07.235536"
       },
       "users": {
         "0xbrayo": {
@@ -18829,14 +18862,15 @@
             "2026-12-07",
             "2026-12-11",
             "2026-12-14",
-            "2026-12-16"
+            "2026-12-16",
+            "2026-12-26"
           ],
           "comment_words": 3929,
           "comments": 162,
           "issues": 103,
           "pr_comments": 118,
           "prs": 90,
-          "prs_merged": 79
+          "prs_merged": 81
         },
         "FarmhouseNetworking": {
           "active_days": [
@@ -18955,25 +18989,27 @@
             "2026-12-19",
             "2026-12-23",
             "2026-12-24",
-            "2026-12-25"
+            "2026-12-25",
+            "2026-12-26"
           ],
-          "comment_words": 58383,
-          "comments": 289,
+          "comment_words": 64128,
+          "comments": 297,
           "issues": 74,
-          "pr_comments": 205,
+          "pr_comments": 216,
           "prs": 53,
-          "prs_merged": 38
+          "prs_merged": 41
         },
         "TimeToLearnAlice": {
           "active_days": [
             "2026-12-23",
-            "2026-12-24"
+            "2026-12-24",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
-          "issues": 2,
-          "pr_comments": 3,
-          "prs": 2,
+          "issues": 3,
+          "pr_comments": 8,
+          "prs": 3,
           "prs_merged": 0
         },
         "VictorWinberg": {
@@ -19024,14 +19060,15 @@
         },
         "ayyan-bhatti": {
           "active_days": [
-            "2026-12-18"
+            "2026-12-18",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 2,
           "pr_comments": 0,
           "prs": 2,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "behdadmansouri": {
           "active_days": [
@@ -19448,11 +19485,11 @@
     },
     "ActivityWatch/aw-leaderboard-firebase": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:18.309410",
-        "issues": "2026-12-26T05:35:17.768162",
-        "pr_comments": "2026-12-26T05:35:20.009327",
-        "prs": "2026-12-26T05:35:18.946339",
-        "prs_merged": "2026-12-26T05:35:19.527002"
+        "comments": "2026-12-26T14:09:09.179926",
+        "issues": "2026-12-26T14:09:08.611757",
+        "pr_comments": "2026-12-26T14:09:10.895337",
+        "prs": "2026-12-26T14:09:09.854207",
+        "prs_merged": "2026-12-26T14:09:10.456371"
       },
       "users": {
         "0xFrama": {
@@ -19548,21 +19585,21 @@
     },
     "ActivityWatch/aw-leaderboard-rust": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:21.111742",
-        "issues": "2026-12-26T05:35:20.573982",
-        "pr_comments": "2026-12-26T05:35:22.587601",
-        "prs": "2026-12-26T05:35:21.592069",
-        "prs_merged": "2026-12-26T05:35:22.076902"
+        "comments": "2026-12-26T14:09:12.021312",
+        "issues": "2026-12-26T14:09:11.536548",
+        "pr_comments": "2026-12-26T14:09:13.491001",
+        "prs": "2026-12-26T14:09:12.470820",
+        "prs_merged": "2026-12-26T14:09:12.909468"
       },
       "users": {}
     },
     "ActivityWatch/aw-notify": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:23.880190",
-        "issues": "2026-12-26T05:35:23.275076",
-        "pr_comments": "2026-12-26T05:35:25.625896",
-        "prs": "2026-12-26T05:35:24.534422",
-        "prs_merged": "2026-12-26T05:35:25.128656"
+        "comments": "2026-12-26T14:09:14.596766",
+        "issues": "2026-12-26T14:09:14.095742",
+        "pr_comments": "2026-12-26T14:09:16.283614",
+        "prs": "2026-12-26T14:09:15.269258",
+        "prs_merged": "2026-12-26T14:09:15.819411"
       },
       "users": {
         "0xbrayo": {
@@ -19762,11 +19799,11 @@
     },
     "ActivityWatch/aw-qt": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:26.996329",
-        "issues": "2026-12-26T05:35:26.397255",
-        "pr_comments": "2026-12-26T05:35:29.520901",
-        "prs": "2026-12-26T05:35:28.128524",
-        "prs_merged": "2026-12-26T05:35:28.917375"
+        "comments": "2026-12-26T14:09:17.628282",
+        "issues": "2026-12-26T14:09:17.068924",
+        "pr_comments": "2026-12-26T14:09:20.642170",
+        "prs": "2026-12-26T14:09:18.734063",
+        "prs_merged": "2026-12-26T14:09:20.002827"
       },
       "users": {
         "0xbrayo": {
@@ -20161,20 +20198,20 @@
             "2026-12-25",
             "2026-12-26"
           ],
-          "comment_words": 80590,
-          "comments": 295,
-          "issues": 58,
-          "pr_comments": 376,
+          "comment_words": 86212,
+          "comments": 305,
+          "issues": 60,
+          "pr_comments": 394,
           "prs": 50,
-          "prs_merged": 37
+          "prs_merged": 38
         },
         "TimeToLearnAlice": {
           "active_days": [
             "2026-12-24",
             "2026-12-26"
           ],
-          "comment_words": 82,
-          "comments": 1,
+          "comment_words": 129,
+          "comments": 2,
           "issues": 3,
           "pr_comments": 9,
           "prs": 3,
@@ -20230,14 +20267,15 @@
         "andreivince": {
           "active_days": [
             "2026-10-04",
-            "2026-10-22"
+            "2026-10-22",
+            "2026-12-26"
           ],
           "comment_words": 70,
           "comments": 1,
           "issues": 1,
           "pr_comments": 2,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "artdgn": {
           "active_days": [
@@ -20782,11 +20820,11 @@
     },
     "ActivityWatch/aw-server": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:30.855710",
-        "issues": "2026-12-26T05:35:30.278104",
-        "pr_comments": "2026-12-26T05:35:33.429773",
-        "prs": "2026-12-26T05:35:31.684516",
-        "prs_merged": "2026-12-26T05:35:32.941914"
+        "comments": "2026-12-26T14:09:21.944968",
+        "issues": "2026-12-26T14:09:21.418103",
+        "pr_comments": "2026-12-26T14:09:26.133136",
+        "prs": "2026-12-26T14:09:22.946790",
+        "prs_merged": "2026-12-26T14:09:25.266300"
       },
       "users": {
         "0xbrayo": {
@@ -21105,14 +21143,15 @@
         },
         "SHANNWD": {
           "active_days": [
-            "2026-12-14"
+            "2026-12-14",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 4,
           "pr_comments": 0,
           "prs": 4,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "ShootingKing-AM": {
           "active_days": [
@@ -21206,23 +21245,24 @@
             "2026-12-25",
             "2026-12-26"
           ],
-          "comment_words": 70378,
-          "comments": 357,
+          "comment_words": 75291,
+          "comments": 365,
           "issues": 71,
-          "pr_comments": 220,
+          "pr_comments": 229,
           "prs": 49,
-          "prs_merged": 28
+          "prs_merged": 32
         },
         "TimeToLearnAlice": {
           "active_days": [
-            "2026-12-24"
+            "2026-12-24",
+            "2026-12-26"
           ],
-          "comment_words": 0,
-          "comments": 0,
+          "comment_words": 65,
+          "comments": 1,
           "issues": 3,
           "pr_comments": 4,
           "prs": 3,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "UnsignedByte": {
           "active_days": [
@@ -21638,14 +21678,15 @@
         },
         "nyla-e": {
           "active_days": [
-            "2026-12-05"
+            "2026-12-05",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "omarish": {
           "active_days": [
@@ -21866,11 +21907,11 @@
     },
     "ActivityWatch/aw-server-rust": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:34.837175",
-        "issues": "2026-12-26T05:35:34.196751",
-        "pr_comments": "2026-12-26T05:35:37.559717",
-        "prs": "2026-12-26T05:35:35.474803",
-        "prs_merged": "2026-12-26T05:35:36.893986"
+        "comments": "2026-12-26T14:09:27.656963",
+        "issues": "2026-12-26T14:09:27.028580",
+        "pr_comments": "2026-12-26T14:09:34.536342",
+        "prs": "2026-12-26T14:09:28.327600",
+        "prs_merged": "2026-12-26T14:09:33.885221"
       },
       "users": {
         "0xbrayo": {
@@ -21948,14 +21989,15 @@
             "2026-10-26",
             "2026-11-11",
             "2026-11-13",
-            "2026-11-22"
+            "2026-11-22",
+            "2026-12-26"
           ],
           "comment_words": 3454,
           "comments": 158,
           "issues": 71,
           "pr_comments": 31,
           "prs": 63,
-          "prs_merged": 53
+          "prs_merged": 54
         },
         "2e3s": {
           "active_days": [
@@ -22363,14 +22405,15 @@
             "2026-12-15",
             "2026-12-16",
             "2026-12-18",
-            "2026-12-23"
+            "2026-12-23",
+            "2026-12-26"
           ],
           "comment_words": 22572,
           "comments": 457,
           "issues": 142,
           "pr_comments": 208,
           "prs": 88,
-          "prs_merged": 78
+          "prs_merged": 79
         },
         "EtaoinWu": {
           "active_days": [
@@ -22792,12 +22835,12 @@
             "2026-12-25",
             "2026-12-26"
           ],
-          "comment_words": 284974,
-          "comments": 1425,
-          "issues": 265,
-          "pr_comments": 1253,
+          "comment_words": 298039,
+          "comments": 1437,
+          "issues": 267,
+          "pr_comments": 1273,
           "prs": 212,
-          "prs_merged": 139
+          "prs_merged": 156
         },
         "TimeToLearnAlice": {
           "active_days": [
@@ -22811,7 +22854,7 @@
           "issues": 6,
           "pr_comments": 20,
           "prs": 6,
-          "prs_merged": 1
+          "prs_merged": 4
         },
         "TomberWolf": {
           "active_days": [
@@ -23832,11 +23875,11 @@
     },
     "ActivityWatch/aw-tauri": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:38.826719",
-        "issues": "2026-12-26T05:35:38.252710",
-        "pr_comments": "2026-12-26T05:35:40.796532",
-        "prs": "2026-12-26T05:35:39.515983",
-        "prs_merged": "2026-12-26T05:35:40.181221"
+        "comments": "2026-12-26T14:09:36.039122",
+        "issues": "2026-12-26T14:09:35.458229",
+        "pr_comments": "2026-12-26T14:09:41.851297",
+        "prs": "2026-12-26T14:09:36.638666",
+        "prs_merged": "2026-12-26T14:09:41.193100"
       },
       "users": {
         "0xbrayo": {
@@ -24209,12 +24252,12 @@
             "2026-12-25",
             "2026-12-26"
           ],
-          "comment_words": 99630,
-          "comments": 491,
-          "issues": 114,
-          "pr_comments": 341,
-          "prs": 83,
-          "prs_merged": 58
+          "comment_words": 105037,
+          "comments": 498,
+          "issues": 119,
+          "pr_comments": 352,
+          "prs": 85,
+          "prs_merged": 71
         },
         "TimeToLearnAlice": {
           "active_days": [
@@ -24226,7 +24269,7 @@
           "issues": 3,
           "pr_comments": 2,
           "prs": 3,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "beedell-roke": {
           "active_days": [
@@ -24301,11 +24344,11 @@
     },
     "ActivityWatch/aw-watcher-afk": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:42.047683",
-        "issues": "2026-12-26T05:35:41.517188",
-        "pr_comments": "2026-12-26T05:35:44.326051",
-        "prs": "2026-12-26T05:35:43.016622",
-        "prs_merged": "2026-12-26T05:35:43.840659"
+        "comments": "2026-12-26T14:09:43.163134",
+        "issues": "2026-12-26T14:09:42.651793",
+        "pr_comments": "2026-12-26T14:09:46.417750",
+        "prs": "2026-12-26T14:09:44.070427",
+        "prs_merged": "2026-12-26T14:09:45.656879"
       },
       "users": {
         "0xbrayo": {
@@ -24534,26 +24577,28 @@
             "2026-12-19",
             "2026-12-23",
             "2026-12-24",
-            "2026-12-25"
+            "2026-12-25",
+            "2026-12-26"
           ],
-          "comment_words": 36740,
-          "comments": 167,
+          "comment_words": 40529,
+          "comments": 172,
           "issues": 27,
-          "pr_comments": 193,
+          "pr_comments": 205,
           "prs": 23,
-          "prs_merged": 16
+          "prs_merged": 18
         },
         "TimeToLearnAlice": {
           "active_days": [
             "2026-12-23",
-            "2026-12-24"
+            "2026-12-24",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 2,
           "pr_comments": 0,
           "prs": 2,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "VictorWinberg": {
           "active_days": [
@@ -24964,11 +25009,11 @@
     },
     "ActivityWatch/aw-watcher-input": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:45.463727",
-        "issues": "2026-12-26T05:35:44.930711",
-        "pr_comments": "2026-12-26T05:35:47.362197",
-        "prs": "2026-12-26T05:35:46.244398",
-        "prs_merged": "2026-12-26T05:35:46.911221"
+        "comments": "2026-12-26T14:09:47.741764",
+        "issues": "2026-12-26T14:09:47.179849",
+        "pr_comments": "2026-12-26T14:09:51.026475",
+        "prs": "2026-12-26T14:09:48.504634",
+        "prs_merged": "2026-12-26T14:09:50.335807"
       },
       "users": {
         "0xbrayo": {
@@ -25122,25 +25167,27 @@
         },
         "Mice7R": {
           "active_days": [
-            "2022-08-30"
+            "2022-08-30",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "Mourtz": {
           "active_days": [
-            "2025-08-05"
+            "2025-08-05",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "Mr-Ples": {
           "active_days": [
@@ -25156,14 +25203,15 @@
         },
         "MrJarnould": {
           "active_days": [
-            "2026-02-23"
+            "2026-02-23",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "TSRBerry": {
           "active_days": [
@@ -25197,14 +25245,26 @@
             "2026-12-02",
             "2026-12-04",
             "2026-12-09",
-            "2026-12-24"
+            "2026-12-24",
+            "2026-12-26"
           ],
-          "comment_words": 8470,
-          "comments": 42,
+          "comment_words": 9276,
+          "comments": 43,
           "issues": 8,
-          "pr_comments": 58,
+          "pr_comments": 59,
           "prs": 6,
-          "prs_merged": 3
+          "prs_merged": 4
+        },
+        "TimeToLearnAlice": {
+          "active_days": [
+            "2026-12-26"
+          ],
+          "comment_words": 216,
+          "comments": 4,
+          "issues": 0,
+          "pr_comments": 0,
+          "prs": 0,
+          "prs_merged": 0
         },
         "Yarish652": {
           "active_days": [
@@ -25232,14 +25292,15 @@
         "amolvenkataraman": {
           "active_days": [
             "2026-11-27",
-            "2026-11-29"
+            "2026-11-29",
+            "2026-12-26"
           ],
           "comment_words": 86,
           "comments": 1,
           "issues": 1,
           "pr_comments": 2,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "backface": {
           "active_days": [
@@ -25553,11 +25614,11 @@
     },
     "ActivityWatch/aw-watcher-vim": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:48.685969",
-        "issues": "2026-12-26T05:35:48.128390",
-        "pr_comments": "2026-12-26T05:35:50.464552",
-        "prs": "2026-12-26T05:35:49.339861",
-        "prs_merged": "2026-12-26T05:35:50.000728"
+        "comments": "2026-12-26T14:09:52.207531",
+        "issues": "2026-12-26T14:09:51.693635",
+        "pr_comments": "2026-12-26T14:09:54.400085",
+        "prs": "2026-12-26T14:09:52.893541",
+        "prs_merged": "2026-12-26T14:09:53.974174"
       },
       "users": {
         "3rd": {
@@ -25629,14 +25690,15 @@
             "2022-05-15",
             "2022-05-21",
             "2023-02-07",
-            "2023-06-17"
+            "2023-06-17",
+            "2026-12-26"
           ],
           "comment_words": 304,
           "comments": 12,
           "issues": 2,
           "pr_comments": 0,
           "prs": 2,
-          "prs_merged": 1
+          "prs_merged": 2
         },
         "Hanaasagi": {
           "active_days": [
@@ -25695,14 +25757,26 @@
             "2026-12-05",
             "2026-12-06",
             "2026-12-24",
-            "2026-12-25"
+            "2026-12-25",
+            "2026-12-26"
           ],
-          "comment_words": 7828,
-          "comments": 21,
+          "comment_words": 7875,
+          "comments": 22,
           "issues": 4,
           "pr_comments": 13,
           "prs": 3,
-          "prs_merged": 2
+          "prs_merged": 3
+        },
+        "TimeToLearnAlice": {
+          "active_days": [
+            "2026-12-26"
+          ],
+          "comment_words": 53,
+          "comments": 1,
+          "issues": 0,
+          "pr_comments": 0,
+          "prs": 0,
+          "prs_merged": 0
         },
         "ahnlabb": {
           "active_days": [
@@ -26024,11 +26098,11 @@
     },
     "ActivityWatch/aw-watcher-vscode": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:51.651142",
-        "issues": "2026-12-26T05:35:51.126323",
-        "pr_comments": "2026-12-26T05:35:53.641036",
-        "prs": "2026-12-26T05:35:52.570047",
-        "prs_merged": "2026-12-26T05:35:53.179635"
+        "comments": "2026-12-26T14:09:55.737972",
+        "issues": "2026-12-26T14:09:55.164894",
+        "pr_comments": "2026-12-26T14:10:00.711297",
+        "prs": "2026-12-26T14:09:56.621992",
+        "prs_merged": "2026-12-26T14:10:00.155133"
       },
       "users": {
         "0xbrayo": {
@@ -26102,10 +26176,11 @@
         },
         "Cyrille37": {
           "active_days": [
-            "2026-05-07"
+            "2026-05-07",
+            "2026-12-26"
           ],
-          "comment_words": 0,
-          "comments": 0,
+          "comment_words": 2,
+          "comments": 1,
           "issues": 1,
           "pr_comments": 0,
           "prs": 0,
@@ -26325,14 +26400,15 @@
             "2026-12-01",
             "2026-12-05",
             "2026-12-24",
-            "2026-12-25"
+            "2026-12-25",
+            "2026-12-26"
           ],
-          "comment_words": 22879,
-          "comments": 39,
-          "issues": 4,
-          "pr_comments": 66,
-          "prs": 4,
-          "prs_merged": 0
+          "comment_words": 24645,
+          "comments": 53,
+          "issues": 5,
+          "pr_comments": 70,
+          "prs": 5,
+          "prs_merged": 1
         },
         "YoungPhlo": {
           "active_days": [
@@ -26937,11 +27013,11 @@
     },
     "ActivityWatch/aw-watcher-web": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:55.049519",
-        "issues": "2026-12-26T05:35:54.474943",
-        "pr_comments": "2026-12-26T05:35:58.277111",
-        "prs": "2026-12-26T05:35:56.179600",
-        "prs_merged": "2026-12-26T05:35:57.807258"
+        "comments": "2026-12-26T14:10:02.184679",
+        "issues": "2026-12-26T14:10:01.561228",
+        "pr_comments": "2026-12-26T14:10:06.211463",
+        "prs": "2026-12-26T14:10:03.248488",
+        "prs_merged": "2026-12-26T14:10:05.482689"
       },
       "users": {
         "0009-0009-1013-986X": {
@@ -28003,21 +28079,22 @@
             "2026-12-25",
             "2026-12-26"
           ],
-          "comment_words": 68062,
-          "comments": 309,
-          "issues": 60,
-          "pr_comments": 236,
-          "prs": 38,
-          "prs_merged": 18
+          "comment_words": 78413,
+          "comments": 328,
+          "issues": 61,
+          "pr_comments": 263,
+          "prs": 39,
+          "prs_merged": 20
         },
         "TimeToLearnAlice": {
           "active_days": [
             "2026-12-23",
             "2026-12-24",
-            "2026-12-25"
+            "2026-12-25",
+            "2026-12-26"
           ],
-          "comment_words": 232,
-          "comments": 2,
+          "comment_words": 335,
+          "comments": 4,
           "issues": 1,
           "pr_comments": 8,
           "prs": 1,
@@ -29230,14 +29307,15 @@
         },
         "kiqicc": {
           "active_days": [
-            "2026-12-19"
+            "2026-12-19",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "kortschak": {
           "active_days": [
@@ -30154,14 +30232,15 @@
         "vverum": {
           "active_days": [
             "2026-11-10",
-            "2026-11-13"
+            "2026-11-13",
+            "2026-12-26"
           ],
           "comment_words": 4,
           "comments": 1,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "vvrossem": {
           "active_days": [
@@ -30287,11 +30366,11 @@
     },
     "ActivityWatch/aw-watcher-window": {
       "last_synced": {
-        "comments": "2026-12-26T05:35:59.574928",
-        "issues": "2026-12-26T05:35:59.035348",
-        "pr_comments": "2026-12-26T05:36:01.827320",
-        "prs": "2026-12-26T05:36:00.419032",
-        "prs_merged": "2026-12-26T05:36:01.320960"
+        "comments": "2026-12-26T14:10:07.522605",
+        "issues": "2026-12-26T14:10:06.971156",
+        "pr_comments": "2026-12-26T14:10:11.496537",
+        "prs": "2026-12-26T14:10:08.770991",
+        "prs_merged": "2026-12-26T14:10:10.907624"
       },
       "users": {
         "0xErwin1": {
@@ -30800,25 +30879,27 @@
             "2026-12-07",
             "2026-12-10",
             "2026-12-12",
-            "2026-12-24"
+            "2026-12-24",
+            "2026-12-26"
           ],
-          "comment_words": 33880,
-          "comments": 199,
+          "comment_words": 35615,
+          "comments": 201,
           "issues": 41,
-          "pr_comments": 144,
+          "pr_comments": 146,
           "prs": 37,
-          "prs_merged": 30
+          "prs_merged": 32
         },
         "TimeToLearnAlice": {
           "active_days": [
-            "2026-12-24"
+            "2026-12-24",
+            "2026-12-26"
           ],
-          "comment_words": 0,
-          "comments": 0,
+          "comment_words": 55,
+          "comments": 1,
           "issues": 2,
           "pr_comments": 0,
           "prs": 2,
-          "prs_merged": 0
+          "prs_merged": 2
         },
         "Valentin-N": {
           "active_days": [
@@ -31158,14 +31239,15 @@
         },
         "jogu": {
           "active_days": [
-            "2026-11-12"
+            "2026-11-12",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "johan-bjareholt": {
           "active_days": [
@@ -31831,11 +31913,11 @@
     },
     "ActivityWatch/aw-watcher-window-wayland": {
       "last_synced": {
-        "comments": "2026-12-26T05:36:03.079101",
-        "issues": "2026-12-26T05:36:02.487763",
-        "pr_comments": "2026-12-26T05:36:05.060076",
-        "prs": "2026-12-26T05:36:03.935391",
-        "prs_merged": "2026-12-26T05:36:04.585506"
+        "comments": "2026-12-26T14:10:12.811997",
+        "issues": "2026-12-26T14:10:12.256372",
+        "pr_comments": "2026-12-26T14:10:15.797853",
+        "prs": "2026-12-26T14:10:13.853974",
+        "prs_merged": "2026-12-26T14:10:15.257953"
       },
       "users": {
         "2e3s": {
@@ -31930,14 +32012,26 @@
             "2026-12-02",
             "2026-12-06",
             "2026-12-07",
-            "2026-12-24"
+            "2026-12-24",
+            "2026-12-26"
           ],
           "comment_words": 5960,
           "comments": 31,
           "issues": 4,
           "pr_comments": 17,
           "prs": 4,
-          "prs_merged": 2
+          "prs_merged": 3
+        },
+        "TimeToLearnAlice": {
+          "active_days": [
+            "2026-12-26"
+          ],
+          "comment_words": 101,
+          "comments": 2,
+          "issues": 0,
+          "pr_comments": 0,
+          "prs": 0,
+          "prs_merged": 0
         },
         "afiorillo": {
           "active_days": [
@@ -32249,14 +32343,15 @@
             "2026-11-06",
             "2026-11-07",
             "2026-12-07",
-            "2026-12-23"
+            "2026-12-23",
+            "2026-12-26"
           ],
           "comment_words": 1024,
           "comments": 8,
           "issues": 5,
           "pr_comments": 7,
           "prs": 4,
-          "prs_merged": 1
+          "prs_merged": 3
         },
         "varac": {
           "active_days": [
@@ -32288,11 +32383,11 @@
     },
     "ActivityWatch/aw-webui": {
       "last_synced": {
-        "comments": "2026-12-26T05:36:06.434760",
-        "issues": "2026-12-26T05:36:05.796903",
-        "pr_comments": "2026-12-26T05:36:08.745560",
-        "prs": "2026-12-26T05:36:07.150139",
-        "prs_merged": "2026-12-26T05:36:08.117675"
+        "comments": "2026-12-26T14:10:17.225130",
+        "issues": "2026-12-26T14:10:16.639189",
+        "pr_comments": "2026-12-26T14:10:19.406991",
+        "prs": "2026-12-26T14:10:17.995851",
+        "prs_merged": "2026-12-26T14:10:18.767992"
       },
       "users": {
         "0xbrayo": {
@@ -33150,13 +33245,14 @@
             "2026-12-18",
             "2026-12-19",
             "2026-12-22",
-            "2026-12-24"
+            "2026-12-24",
+            "2026-12-26"
           ],
           "comment_words": 19130,
           "comments": 655,
-          "issues": 240,
+          "issues": 241,
           "pr_comments": 333,
-          "prs": 190,
+          "prs": 191,
           "prs_merged": 172
         },
         "F1Justin": {
@@ -33970,10 +34066,10 @@
             "2026-12-25",
             "2026-12-26"
           ],
-          "comment_words": 417306,
-          "comments": 2251,
+          "comment_words": 420886,
+          "comments": 2257,
           "issues": 491,
-          "pr_comments": 1611,
+          "pr_comments": 1615,
           "prs": 403,
           "prs_merged": 321
         },
@@ -34010,6 +34106,17 @@
           "issues": 0,
           "pr_comments": 0,
           "prs": 0,
+          "prs_merged": 0
+        },
+        "UdeepChowdary": {
+          "active_days": [
+            "2026-12-26"
+          ],
+          "comment_words": 0,
+          "comments": 0,
+          "issues": 1,
+          "pr_comments": 0,
+          "prs": 1,
           "prs_merged": 0
         },
         "Vinfall": {
@@ -36118,11 +36225,11 @@
     },
     "ActivityWatch/docs": {
       "last_synced": {
-        "comments": "2026-12-26T05:36:10.084424",
-        "issues": "2026-12-26T05:36:09.560260",
-        "pr_comments": "2026-12-26T05:36:12.617295",
-        "prs": "2026-12-26T05:36:10.929521",
-        "prs_merged": "2026-12-26T05:36:12.125364"
+        "comments": "2026-12-26T14:10:20.809943",
+        "issues": "2026-12-26T14:10:20.257774",
+        "pr_comments": "2026-12-26T14:10:27.210767",
+        "prs": "2026-12-26T14:10:21.783632",
+        "prs_merged": "2026-12-26T14:10:26.624916"
       },
       "users": {
         "0xbrayo": {
@@ -36260,6 +36367,17 @@
           "pr_comments": 0,
           "prs": 1,
           "prs_merged": 1
+        },
+        "Engineer-Extreme": {
+          "active_days": [
+            "2026-12-26"
+          ],
+          "comment_words": 0,
+          "comments": 0,
+          "issues": 1,
+          "pr_comments": 0,
+          "prs": 1,
+          "prs_merged": 0
         },
         "ErikBjare": {
           "active_days": [
@@ -36403,14 +36521,15 @@
         "Game4Move78": {
           "active_days": [
             "2025-02-03",
-            "2025-05-15"
+            "2025-05-15",
+            "2026-12-26"
           ],
           "comment_words": 54,
           "comments": 1,
           "issues": 2,
           "pr_comments": 4,
           "prs": 2,
-          "prs_merged": 0
+          "prs_merged": 2
         },
         "GrimmTheShrimp": {
           "active_days": [
@@ -36586,25 +36705,27 @@
         },
         "StoppingBuck": {
           "active_days": [
-            "2025-03-02"
+            "2025-03-02",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "TH3JU1C3": {
           "active_days": [
-            "2026-12-20"
+            "2026-12-20",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "Tartabarta": {
           "active_days": [
@@ -36676,27 +36797,29 @@
             "2026-12-22",
             "2026-12-23",
             "2026-12-24",
-            "2026-12-25"
+            "2026-12-25",
+            "2026-12-26"
           ],
-          "comment_words": 28022,
-          "comments": 139,
+          "comment_words": 29932,
+          "comments": 142,
           "issues": 49,
-          "pr_comments": 52,
+          "pr_comments": 53,
           "prs": 47,
-          "prs_merged": 35
+          "prs_merged": 44
         },
         "TimeToLearnAlice": {
           "active_days": [
             "2026-12-23",
             "2026-12-24",
-            "2026-12-25"
+            "2026-12-25",
+            "2026-12-26"
           ],
-          "comment_words": 69,
-          "comments": 1,
+          "comment_words": 454,
+          "comments": 9,
           "issues": 4,
           "pr_comments": 1,
           "prs": 4,
-          "prs_merged": 1
+          "prs_merged": 3
         },
         "VirenMohindra": {
           "active_days": [
@@ -36781,14 +36904,15 @@
         },
         "akirad3d4": {
           "active_days": [
-            "2026-12-17"
+            "2026-12-17",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "akohlbecker": {
           "active_days": [
@@ -37250,14 +37374,15 @@
         },
         "meonkeys": {
           "active_days": [
-            "2024-12-09"
+            "2024-12-09",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "michaeljelly": {
           "active_days": [
@@ -37301,14 +37426,15 @@
             "2026-10-14",
             "2026-11-06",
             "2026-12-06",
-            "2026-12-23"
+            "2026-12-23",
+            "2026-12-26"
           ],
           "comment_words": 86,
           "comments": 2,
           "issues": 7,
           "pr_comments": 0,
           "prs": 5,
-          "prs_merged": 4
+          "prs_merged": 5
         },
         "nenad": {
           "active_days": [
@@ -37525,14 +37651,15 @@
         },
         "scottsgevor": {
           "active_days": [
-            "2026-12-03"
+            "2026-12-03",
+            "2026-12-26"
           ],
           "comment_words": 0,
           "comments": 0,
           "issues": 1,
           "pr_comments": 0,
           "prs": 1,
-          "prs_merged": 0
+          "prs_merged": 1
         },
         "sdht0": {
           "active_days": [
